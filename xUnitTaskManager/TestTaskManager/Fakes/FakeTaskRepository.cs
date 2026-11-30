@@ -3,10 +3,10 @@ using TaskManager.Models;
 using TaskManager.Models.Enums;
 using TaskManager.Repositories.Interfaces;
 
-namespace TaskManager.Repositories;
+namespace TestTaskManager.Fakes;
 
-// Implementação temporária em memória. Será substituída pela versão com EF Core.
-public class InMemoryTaskRepository : ITaskRepository
+// Implementação fake de ITaskRepository em memória, usada apenas nos testes unitários.
+public class FakeTaskRepository : ITaskRepository
 {
     private readonly ConcurrentDictionary<Guid, TaskItem> _tasks = new();
 

@@ -5,6 +5,10 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManager", "TaskManager\TaskManager.csproj", "{8ED833F5-2FF4-44E3-A7BB-0937F2B70A5B}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "xUnitTaskManager", "xUnitTaskManager", "{7D11A33C-A064-3A93-F8A3-38A0D54CAAB6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestTaskManager", "xUnitTaskManager\TestTaskManager\TestTaskManager.csproj", "{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -27,8 +31,23 @@ Global
 		{8ED833F5-2FF4-44E3-A7BB-0937F2B70A5B}.Release|x64.Build.0 = Release|Any CPU
 		{8ED833F5-2FF4-44E3-A7BB-0937F2B70A5B}.Release|x86.ActiveCfg = Release|Any CPU
 		{8ED833F5-2FF4-44E3-A7BB-0937F2B70A5B}.Release|x86.Build.0 = Release|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Debug|x64.Build.0 = Debug|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Debug|x86.Build.0 = Debug|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Release|x64.ActiveCfg = Release|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Release|x64.Build.0 = Release|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Release|x86.ActiveCfg = Release|Any CPU
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0A407EAB-89A0-4D0A-A006-EA2A33D048D2} = {7D11A33C-A064-3A93-F8A3-38A0D54CAAB6}
 	EndGlobalSection
 EndGlobal
